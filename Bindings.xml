@@ -1,0 +1,5 @@
+<Bindings>
+	<Binding name="MESSAGEBOARD_TOGGLE" category="MessageBoard" description="Open or close the board">
+		MessageBoardBinding_Toggle()
+	</Binding>
+</Bindings>
