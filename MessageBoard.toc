@@ -2,7 +2,7 @@
 ## Title: MessageBoard
 ## IconTexture: Interface\LFGFrame\UI-LFG-PORTRAIT
 ## Notes: Whisper board with history: every conversation, character and Battle.net, in one place. The LFG tab shows who whispered while your listing was live, with an invite button on each row. |cffffffff/mb|r toggles, |cffffffff/mb reset|r clears the history.
-## Author: Medivh
+## Author: metalgrid
 ## Version: @project-version@
 ## X-Flavor: Forever
 ## X-Curse-Project-ID: 1857909
